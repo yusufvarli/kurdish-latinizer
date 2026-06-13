@@ -1,7 +1,6 @@
 import re
 
 latin_test_string = r"""Her ku havîn tê çalakî kêm dibin, lê dîsa jî hin çalakî hene. Me ew dan hev."""
-arabic_test_string = r"""ھەر کو ھاڤین تێ چالاکی کێم دئبئن, لێ دیسا ژی ھئن چالاکی ھەنە. مە ەو دان ھەڤ"""
 
 letters = {
     "a" : "ا", "b" : "ب", "c" : "ج", "ç" : "چ", "d" : "د",
